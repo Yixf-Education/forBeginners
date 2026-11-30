@@ -135,6 +135,7 @@
 * [重磅｜xpinyin v3.2 更新！LaTeX 汉字自动注音宏包迎来社区新版，一键完成汉字注音](https://mp.weixin.qq.com/s/cWOWOYJYkwzQi8t_WuNXMg)
 * [再也不用手动改文献！这款 BibUpdate 神器，让你 BibTeX 文献库自动满血复活](https://mp.weixin.qq.com/s/olMw5m0IeK8MA2MHK-eIzg)
 * [LaTeX 写书信还能这么美！这套季节风信纸模板直接封神](https://mp.weixin.qq.com/s/TUnQWcU29BCoelTKPp-k0w)
+* [告别死板方框！LiquidGlass：让你的定理框拥有磨砂毛玻璃高级感](https://mp.weixin.qq.com/s/RV3_g5szmtAOP7a1NWYCzw)
 
 ## 编辑器与工具
 * [Crixet - An AI Latex Editor](https://app.crixet.com/)
@@ -201,6 +202,7 @@
 * [告别 Overleaf 限制！自建高校级 LaTeX 协作平台：LaTeX Core 架构与实践](https://mp.weixin.qq.com/s/iNvCQah8o6XAII7tEeixxA?poc_token=HOjlqWqjWBBfcjcG42QaSVeS9UoaLinmimMyGO-Y)
 * [Pulala-180/Switchable-color-scheme-LaTeX-template](https://github.com/Pulala-180/Switchable-color-scheme-LaTeX-template)
 * [还在用 PDF 阅读器放 Beamer？告别 Overleaf 与 Adobe！这款学术党专属开源神器，把 LaTeX 演讲体验直接拉满！](https://mp.weixin.qq.com/s/kAsOFbodu8PN-Hyv9rwPBw)
+* [400 页论文改字只需 14 毫秒！有人用 Rust 重写了 LaTeX 引擎，实时预览终于要来了](https://mp.weixin.qq.com/s/CXQaO5i3B_dAPddlG4i__g)
 
 
 ## 教学
