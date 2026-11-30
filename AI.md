@@ -104,6 +104,7 @@
 * [不想买token？本地部署AI模型+数据看板](https://mp.weixin.qq.com/s/ULoe69o6iXQDgoInjl2CAg)
 * [DeepSeek 24.7万星底座，AI生信桌面收录2174个技能](https://mp.weixin.qq.com/s/Bp3Z4NJHJoSIc8tZyF1djw)
 * [终于有知识库能分析你电脑里的上万文件，秒级出结果，非常方便！](https://mp.weixin.qq.com/s/Hi8fLxPMGDF0gz9nlqZEPg)
+* [科研AI助手哪家强？Claude Code、YILA、Codex、WorkBuddy、Grok Bot万字测评](https://mp.weixin.qq.com/s/aGVHZAo1PnyG82vWEEhbsA)
 
 
 ## 变革思考
@@ -478,6 +479,9 @@
 * [分享5个神级Skill，用完真的有点回不去了](https://mp.weixin.qq.com/s/KGL0NLzTlnHMc1VdBmbZ1A)
 * [academic-figure-skill一键部署，29 种图型，按期刊版面出图](https://mp.weixin.qq.com/s/lIGlQZ0r50ZJ7HPb3LpJ4A?poc_token=HIwV9WqjsebTcZ9SsSBqBPQ4rlq_cfe52vcr1ZKC)
 * [刚刚，微软官方公开了科研研究Skill](https://mp.weixin.qq.com/s/ZUtDQjIfcdgyxtGbxVHtzw)
+* [这个查文献的开源 MCP，算是科研必备了](https://mp.weixin.qq.com/s/e41ZBjbcdQZiFzmO0GhCSA)
+* [从Idea到投稿！DeepSeek Harness 科研 Skill 全搞定！](https://mp.weixin.qq.com/s/E3Gapj3GxpMqrkzU2OyiZQ)
+* [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/QmIkCn3NVugbscc8UDQbVA)
 
 ## Claude & Codex
 
