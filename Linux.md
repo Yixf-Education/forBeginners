@@ -78,6 +78,7 @@
 * [Linux · 第一章《一切皆是文件：看懂这件事，你才真正踏进 Linux》](https://mp.weixin.qq.com/s/aMBF2KJgp3ATsrwUZRLyFA)
 * [在Linux中的一个目录能存放多少文件？](https://mp.weixin.qq.com/s/wKlZokgobjGwGz12gMqjhA)
 * [Linux Beginner Tutorials | Linux.org](https://www.linux.org/forums/linux-beginner-tutorials.123/)
+* [Linux发行版Ubuntu、Arch、Debor怎么挑？](https://mp.weixin.qq.com/s/fnFXru6zu9XL7wwfZRIQFQ)
 
 ## 杂烩
 * [2015年最弱的密码和最强的密码](https://linux.cn/article-6918-1.html)
