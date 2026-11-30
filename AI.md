@@ -105,6 +105,8 @@
 * [DeepSeek 24.7万星底座，AI生信桌面收录2174个技能](https://mp.weixin.qq.com/s/Bp3Z4NJHJoSIc8tZyF1djw)
 * [终于有知识库能分析你电脑里的上万文件，秒级出结果，非常方便！](https://mp.weixin.qq.com/s/Hi8fLxPMGDF0gz9nlqZEPg)
 * [科研AI助手哪家强？Claude Code、YILA、Codex、WorkBuddy、Grok Bot万字测评](https://mp.weixin.qq.com/s/aGVHZAo1PnyG82vWEEhbsA)
+* [我的Zotero进化了！找文献、读文献、写综述... 完美闭环了！](https://mp.weixin.qq.com/s/covfQzWB6KbbncoXZrOCmA)
+* [Pi Agent：一个小而能打的终端编程助手](https://mp.weixin.qq.com/s/j8-81LDTKtyy3MTegzG-Ow)
 
 
 ## 变革思考
@@ -482,6 +484,7 @@
 * [这个查文献的开源 MCP，算是科研必备了](https://mp.weixin.qq.com/s/e41ZBjbcdQZiFzmO0GhCSA)
 * [从Idea到投稿！DeepSeek Harness 科研 Skill 全搞定！](https://mp.weixin.qq.com/s/E3Gapj3GxpMqrkzU2OyiZQ)
 * [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/QmIkCn3NVugbscc8UDQbVA)
+* [一个可检索全球12亿文献搜索的Skill，找文献、筛论文、查PDF 十分钟搞定！](https://mp.weixin.qq.com/s/TH-1DOHmHOgo-Lmo1bVrMA)
 
 ## Claude & Codex
 
