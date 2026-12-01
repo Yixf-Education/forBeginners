@@ -201,6 +201,7 @@
 * [应审稿人要求| pseudo bulk差异分析](https://mp.weixin.qq.com/s/uFQQY00qFDUTYbnPKA0pcg)
 * [单细胞UMAP图还能画成“山脉”？Python复刻论文同款3D密度图，附2D版完整代码](https://mp.weixin.qq.com/s/p4fycUDKc6jLSKzZ1IAxAg)
 * [单细胞 RNA-seq 双包体Doublet过滤需要注意的几个小点](https://mp.weixin.qq.com/s/Sy-n2MoRiWcCUaTXJXy0AA)
+* [SOFA软件实操教程（二）｜单细胞多组学数据分析](https://mp.weixin.qq.com/s/P9IRwuWT_Jv2Jp3ebTntUg)
 
 ## scATAC-seq
 
