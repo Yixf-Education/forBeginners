@@ -485,6 +485,10 @@
 * [从Idea到投稿！DeepSeek Harness 科研 Skill 全搞定！](https://mp.weixin.qq.com/s/E3Gapj3GxpMqrkzU2OyiZQ)
 * [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/QmIkCn3NVugbscc8UDQbVA)
 * [一个可检索全球12亿文献搜索的Skill，找文献、筛论文、查PDF 十分钟搞定！](https://mp.weixin.qq.com/s/TH-1DOHmHOgo-Lmo1bVrMA)
+* [WorkBuddy安装Nature Skills（正是时候）](https://mp.weixin.qq.com/s/jkFgC3pv75pX6CDJ6FF-0w)
+* [蒸馏1287份Nature审稿意见后，每份SCI初稿都该让这个skill过一遍](https://mp.weixin.qq.com/s/p9YQMXrkVbGsxAcfn_Qgdw)
+* [206个科研 Skills，我劝你先装这两个](https://mp.weixin.qq.com/s/GtD6tVS0xHTVU90f4q7wIQ)
+* [Google Research提出7智能体审稿框架：一下午让Claude、Codex给论文做完一轮投稿前预审](https://mp.weixin.qq.com/s/sM2rpRtjuH0ItMOyZ0dJ3g)
 
 ## Claude & Codex
 
