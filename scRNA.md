@@ -218,6 +218,7 @@
 * [基于Signac的motif分析流程学习](https://mp.weixin.qq.com/s/CAUlyjGJ9yz_aJrEc7WWOg)
 * [22种人不同组织scATAC质控](https://mp.weixin.qq.com/s/KOHYLHJkOyxDkwKbD1g3KQ)
 * [只有 fragment 文件能做 scATAC 分析吗？](https://mp.weixin.qq.com/s/iUJCq4QLrmIaUsrHqBw8Lg)
+* [10x Multiome 专题｜Multiome（scRNA+ATAC）人脑数据实战：表达 + 染色质开放同步解析](https://mp.weixin.qq.com/s/VjTGz9xg0PvWVv4600DQRQ)
 
 ## 数据集
 
