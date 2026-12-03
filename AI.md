@@ -489,6 +489,7 @@
 * [蒸馏1287份Nature审稿意见后，每份SCI初稿都该让这个skill过一遍](https://mp.weixin.qq.com/s/p9YQMXrkVbGsxAcfn_Qgdw)
 * [206个科研 Skills，我劝你先装这两个](https://mp.weixin.qq.com/s/GtD6tVS0xHTVU90f4q7wIQ)
 * [Google Research提出7智能体审稿框架：一下午让Claude、Codex给论文做完一轮投稿前预审](https://mp.weixin.qq.com/s/sM2rpRtjuH0ItMOyZ0dJ3g)
+* [github超全学术skill整理🌟](https://mp.weixin.qq.com/s/fSV72HkoRYqbGBbVhjczsw)
 
 ## Claude & Codex
 
