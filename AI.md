@@ -188,6 +188,7 @@
 * [Anthropic给AI喂下“迷魂药”！抹掉考场记忆后，Claude当场勒索人类](https://mp.weixin.qq.com/s/wJl2ltG1YhB8NjsKwvfI4g)
 * [医生几十年没查出的疾病，AI找到了！未来临床诊断，可能被彻底改变！新英格兰医学杂志和华尔街日报分别报道了人工智能的新突破](https://mp.weixin.qq.com/s/uTxQzF7itJBaZCl-qbzHHg)
 * [主人「去世」后，唯一选择活下去的 AI，花剩 5 美元后关掉了自己](https://mp.weixin.qq.com/s/kyMD9FOx5_ACjrwl_AESEQ)
+* [AI 没取代教授，先取代了参考文献](https://mp.weixin.qq.com/s/vWvzFBodDsbrULB9_Vu4FA)
 
 
 ## 基本使用
