@@ -570,6 +570,7 @@
 * [同一份序列，为什么会建出不同的树？｜用四条序列算懂 NJ、MP、ML 和 BI](https://mp.weixin.qq.com/s/qliXhLnRU_mZOL31671yYA)
 * [Meta森林图怎么看？？](https://mp.weixin.qq.com/s/46XMlFfmbbKhY2wf1eFTVA)
 * [做生信必看！9 张经典图表解读](https://mp.weixin.qq.com/s/mZChX0DZqrDVePHWQW5DXQ)
+* [生信分析里最常用的7种机器学习，到底该在什么时候用？](https://mp.weixin.qq.com/s/qn_vImIQqlTnuAiaHvlfHA)
 
 ## 系统课程
 
