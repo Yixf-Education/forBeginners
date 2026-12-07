@@ -150,6 +150,7 @@
 * [为什么 Linux 命令名都这么短？（ls、cd、grep 背后的秘密）](https://mp.weixin.qq.com/s/JDCyzpcb-r7-ear6DAe79g?poc_token=HGwRlmqjmCEixPUoFWIMu-tfxSLHXrXZrRHjnVIx)
 * [90% 程序员都不会用 Terminal：这 11 个技巧，让你的效率直接翻倍](https://mp.weixin.qq.com/s/m8jhQX4lHd0ucwyQ8rqBfw)
 * [这只yazi真香](https://mp.weixin.qq.com/s/tGTGT9YsPKSVLjKyiqxmcg)
+* [Linux 桌面不是一天变好用的，这 15 个节点很关键](https://mp.weixin.qq.com/s/l2_bEtM2VD-C9KSR42bIEA)
 
 ## 命令行
 * [**ibraheemdev/modern-unix: A collection of modern/faster/saner alternatives to common unix commands.**](https://github.com/ibraheemdev/modern-unix)
