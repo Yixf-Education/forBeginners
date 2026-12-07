@@ -113,6 +113,7 @@
 * [牛逼，GitHub有人把中小学到高中的全学科知识图谱做出来了，可以更加高效的辅导孩子学习。](https://mp.weixin.qq.com/s/eoCDtoUtl0sMjKAVqrQLTw)
 * [xiaoyang111222/cn-math-taxonomy: 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。](https://github.com/xiaoyang111222/cn-math-taxonomy)
 * [Nature Reviews Cancer，单细胞肿瘤系统发育学](https://mp.weixin.qq.com/s/FwiOQRpMYt5t9XMHZQclJw)
+* [大学高中化，老师和学生都“越来越累”](https://mp.weixin.qq.com/s/VMA45baFXTHF0KalNYzl5Q)
 
 ## 统计
 
