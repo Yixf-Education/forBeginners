@@ -189,6 +189,10 @@
 * [医生几十年没查出的疾病，AI找到了！未来临床诊断，可能被彻底改变！新英格兰医学杂志和华尔街日报分别报道了人工智能的新突破](https://mp.weixin.qq.com/s/uTxQzF7itJBaZCl-qbzHHg)
 * [主人「去世」后，唯一选择活下去的 AI，花剩 5 美元后关掉了自己](https://mp.weixin.qq.com/s/kyMD9FOx5_ACjrwl_AESEQ)
 * [AI 没取代教授，先取代了参考文献](https://mp.weixin.qq.com/s/vWvzFBodDsbrULB9_Vu4FA)
+* [山姆·奥特曼最新预言：颠覆数学后，AI下个目标是生物医学，有望将人类千年科学探索压缩至一年](https://mp.weixin.qq.com/s/q9QkOV4ENxZMq-ecbhWogA)
+* [AI生成的R代码能运行，为什么逻辑仍可能错？](https://mp.weixin.qq.com/s/puj9f9GpMshjQrhrHeJHug)
+* [OpenAI｜58万条科研消息揭示科学家如何使用人工智能](https://mp.weixin.qq.com/s/oaDVkzAAoyzmaFd1H7_y3Q)
+* [科学前沿：科学家如何使用 ChatGPT | OpenAI](https://openai.com/zh-Hans-CN/index/science-at-the-frontier/)
 
 
 ## 基本使用
@@ -357,6 +361,7 @@
 * [GPT-6 + Zotero + Skill，全自动生成文献综述和文章精读报告](https://mp.weixin.qq.com/s?__biz=MzkzODQ3NzY3MQ==&mid=2247519533&idx=1&sn=12d95ca07341d6a7f0606eee599a949e&scene=21&poc_token=HMw66Gqjlef_6U1pO-zlnqLtmfNtbYyQQKRKhKRl)
 * [为了不逐篇啃文献，我用R写了个论文阅读Skill，开放体验！](https://mp.weixin.qq.com/s/DhmNnlxmfavm1qstJvtqUw)
 * [谷歌云 AI 研究团队推出多智能体 PaperOrchestra，从实验日志直接输出 LaTeX 投稿稿件](https://mp.weixin.qq.com/s/zETpO1LG3CD0g3PXAc87tw)
+* [2步让Workbuddy变成文献阅读神器](https://mp.weixin.qq.com/s/zDKhuiOMOud0-X2aT0AQAw)
 
 
 ## 分析绘图
@@ -491,6 +496,8 @@
 * [206个科研 Skills，我劝你先装这两个](https://mp.weixin.qq.com/s/GtD6tVS0xHTVU90f4q7wIQ)
 * [Google Research提出7智能体审稿框架：一下午让Claude、Codex给论文做完一轮投稿前预审](https://mp.weixin.qq.com/s/sM2rpRtjuH0ItMOyZ0dJ3g)
 * [github超全学术skill整理🌟](https://mp.weixin.qq.com/s/fSV72HkoRYqbGBbVhjczsw)
+* [电子书囤了一堆也不看？我把自用的私人图书馆开源了](https://mp.weixin.qq.com/s/VQKbN-Bcn4yhQbC4yLPcvA)
+* [绝了！用WorkBuddy一句话搓出3D立体绘本（附SKILL）](https://mp.weixin.qq.com/s/JZLjNmxooyLUiKsOX2nd3Q)
 
 ## Claude & Codex
 
