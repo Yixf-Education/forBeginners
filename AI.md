@@ -500,6 +500,8 @@
 * [电子书囤了一堆也不看？我把自用的私人图书馆开源了](https://mp.weixin.qq.com/s/VQKbN-Bcn4yhQbC4yLPcvA)
 * [绝了！用WorkBuddy一句话搓出3D立体绘本（附SKILL）](https://mp.weixin.qq.com/s/JZLjNmxooyLUiKsOX2nd3Q)
 * [auto-optimize | 不仅能加速生信算法，可以优化任意软件—函数、算法、工作流、自定义 kernel、机器学习等](https://mp.weixin.qq.com/s/0Loca8_dhmGk1yEdRalprg)
+* [43个科研智能体工具：文献调研、自动实验、论文写作与科研绘图](https://mp.weixin.qq.com/s/zZWB-Cd0O49cy5B9b_mdLw)
+* [在WorkBuddy上挖到一个挺离谱的Skill，可以链接全球12亿文献知识库！论文党也能搭建专属AI科研工作台](https://mp.weixin.qq.com/s/nqW2SObczMO1ND7Elgr1GQ)
 
 ## Claude & Codex
 
@@ -584,6 +586,7 @@
 * [刚刚，Claude四周重写30个生物模型，ScienceIDE已规模化训练AI科学家](https://mp.weixin.qq.com/s/TVxmHaOAUMlKn4MqBxKenQ)
 * [博林智研上线 WorkBuddy：医学科研的 AI 工作台](https://mp.weixin.qq.com/s/mYsyLoRzKE4AjLLlDWP4Ow)
 * [AIPOCH Open-Science科研工作台1.0.0 正式发布：为“可复现”而生，用 .science 研究包交接科研项目](https://mp.weixin.qq.com/s/_m598T-oA-CeM_RDIOGt9w)
+* [腾讯科研版WorkBuddy：Arscal上线](https://mp.weixin.qq.com/s/1kgZoNna2rvSnzwjFN1MfA)
 
 ## 学习资料
 
