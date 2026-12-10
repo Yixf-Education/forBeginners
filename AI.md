@@ -362,6 +362,7 @@
 * [为了不逐篇啃文献，我用R写了个论文阅读Skill，开放体验！](https://mp.weixin.qq.com/s/DhmNnlxmfavm1qstJvtqUw)
 * [谷歌云 AI 研究团队推出多智能体 PaperOrchestra，从实验日志直接输出 LaTeX 投稿稿件](https://mp.weixin.qq.com/s/zETpO1LG3CD0g3PXAc87tw)
 * [2步让Workbuddy变成文献阅读神器](https://mp.weixin.qq.com/s/zDKhuiOMOud0-X2aT0AQAw)
+* [别再直接问大模型“帮我想个选题”了！试试这张会自己查文献生长的画布](https://mp.weixin.qq.com/s/mRyG6tiB7tLzp3EBCoce7w)
 
 
 ## 分析绘图
@@ -498,6 +499,7 @@
 * [github超全学术skill整理🌟](https://mp.weixin.qq.com/s/fSV72HkoRYqbGBbVhjczsw)
 * [电子书囤了一堆也不看？我把自用的私人图书馆开源了](https://mp.weixin.qq.com/s/VQKbN-Bcn4yhQbC4yLPcvA)
 * [绝了！用WorkBuddy一句话搓出3D立体绘本（附SKILL）](https://mp.weixin.qq.com/s/JZLjNmxooyLUiKsOX2nd3Q)
+* [auto-optimize | 不仅能加速生信算法，可以优化任意软件—函数、算法、工作流、自定义 kernel、机器学习等](https://mp.weixin.qq.com/s/0Loca8_dhmGk1yEdRalprg)
 
 ## Claude & Codex
 
