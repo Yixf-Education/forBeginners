@@ -501,6 +501,7 @@
 * [绝了！用WorkBuddy一句话搓出3D立体绘本（附SKILL）](https://mp.weixin.qq.com/s/JZLjNmxooyLUiKsOX2nd3Q)
 * [auto-optimize | 不仅能加速生信算法，可以优化任意软件—函数、算法、工作流、自定义 kernel、机器学习等](https://mp.weixin.qq.com/s/0Loca8_dhmGk1yEdRalprg)
 * [43个科研智能体工具：文献调研、自动实验、论文写作与科研绘图](https://mp.weixin.qq.com/s/zZWB-Cd0O49cy5B9b_mdLw)
+* [给 WorkBuddy 装上这个 Skill：国家智慧教育平台的教材，一句话下载、整理、还能出练习卷](https://mp.weixin.qq.com/s/Fy0NaxrGuAuSihcDscDLUA)
 * [在WorkBuddy上挖到一个挺离谱的Skill，可以链接全球12亿文献知识库！论文党也能搭建专属AI科研工作台](https://mp.weixin.qq.com/s/nqW2SObczMO1ND7Elgr1GQ)
 
 ## Claude & Codex
