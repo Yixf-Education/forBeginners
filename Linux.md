@@ -451,6 +451,7 @@
 * [Linux 老用户都可以试试，这 5 个终端工具太实用了](https://mp.weixin.qq.com/s/CtAroHRcQrGWr9dhT7fiEg)
 * [Linux 必会的 108 个操作](https://mp.weixin.qq.com/s/8dwiU5inB0t2lDzZOPyDdQ)
 * [13 条命令，摸清一台陌生 Linux](https://mp.weixin.qq.com/s/XWBVSVxSPD1dUkjWIEt4Ug)
+* [AI Agent 都在卷桌面端，我却用这 4 个命令行工具把终端变得更顺手了](https://mp.weixin.qq.com/s/DfSPiOw6-Nn240Rpc3gLjQ)
 
   
 
