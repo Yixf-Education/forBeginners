@@ -127,6 +127,7 @@
 * [Nature Methods等｜空间转录组细胞通讯工具大横评：9款软件安装、速度、绘图与引用实测](https://mp.weixin.qq.com/s/YcrPATpr2H63NMpq84D6Mw?poc_token=HKBxYWqjVLb8XcWnbo5jsJVxmsqHAaOzpI5bAKma)
 * [多样本空间转录组 Harmony 整合与标签转移指南](https://mp.weixin.qq.com/s/qc0I9sGMtoaQkkEUru_EcQ)
 * [空间组学进入虚拟时代：从细胞生态图谱到组织重建与功能预测](https://mp.weixin.qq.com/s/IIXqdvE_yXQWTSs7n2eDfw)
+* [Xenium 5K 细胞怎么注释？结合 113 张切片和源码聊聊几个常见坑](https://mp.weixin.qq.com/s/-1Hi64AHEuYnMpwbRv0bFA)
 
 ## Markers
 
