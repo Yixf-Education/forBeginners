@@ -107,6 +107,7 @@
 * [科研AI助手哪家强？Claude Code、YILA、Codex、WorkBuddy、Grok Bot万字测评](https://mp.weixin.qq.com/s/aGVHZAo1PnyG82vWEEhbsA)
 * [我的Zotero进化了！找文献、读文献、写综述... 完美闭环了！](https://mp.weixin.qq.com/s/covfQzWB6KbbncoXZrOCmA)
 * [Pi Agent：一个小而能打的终端编程助手](https://mp.weixin.qq.com/s/j8-81LDTKtyy3MTegzG-Ow)
+* [WorkBuddy20个模型，哪个最便宜？哪个最好用？1 分钟讲清楚](https://mp.weixin.qq.com/s/UJhJu-8Ur2ouHt-obR0F2w)
 
 
 ## 变革思考
@@ -363,6 +364,7 @@
 * [谷歌云 AI 研究团队推出多智能体 PaperOrchestra，从实验日志直接输出 LaTeX 投稿稿件](https://mp.weixin.qq.com/s/zETpO1LG3CD0g3PXAc87tw)
 * [2步让Workbuddy变成文献阅读神器](https://mp.weixin.qq.com/s/zDKhuiOMOud0-X2aT0AQAw)
 * [别再直接问大模型“帮我想个选题”了！试试这张会自己查文献生长的画布](https://mp.weixin.qq.com/s/mRyG6tiB7tLzp3EBCoce7w)
+* [WorkBuddy上架科研Buddy应用，一键切换科研专业AI工作台！](https://mp.weixin.qq.com/s/JSRrZFsR-oxuFPqKLfnWEw)
 
 
 ## 分析绘图
