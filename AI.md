@@ -108,6 +108,9 @@
 * [我的Zotero进化了！找文献、读文献、写综述... 完美闭环了！](https://mp.weixin.qq.com/s/covfQzWB6KbbncoXZrOCmA)
 * [Pi Agent：一个小而能打的终端编程助手](https://mp.weixin.qq.com/s/j8-81LDTKtyy3MTegzG-Ow)
 * [WorkBuddy20个模型，哪个最便宜？哪个最好用？1 分钟讲清楚](https://mp.weixin.qq.com/s/UJhJu-8Ur2ouHt-obR0F2w)
+* [为什么我放弃 ego-lite，主力切回 Tabbit](https://mp.weixin.qq.com/s/i9qqlZ_XHcC-ytPZ4qRguA)
+* [HelixMind具有自进化特征的科研智能体，支持构建虚拟个人实验室](https://mp.weixin.qq.com/s/bZRLVDPE7s4cK7wvygU34A)
+* [被AI御三家像猴一样耍的时候，应该怎么统一工作环境？](https://mp.weixin.qq.com/s/l-yghAfJpgkzTLCLvKsKKQ)
 
 
 ## 变革思考
@@ -194,6 +197,7 @@
 * [AI生成的R代码能运行，为什么逻辑仍可能错？](https://mp.weixin.qq.com/s/puj9f9GpMshjQrhrHeJHug)
 * [OpenAI｜58万条科研消息揭示科学家如何使用人工智能](https://mp.weixin.qq.com/s/oaDVkzAAoyzmaFd1H7_y3Q)
 * [科学前沿：科学家如何使用 ChatGPT | OpenAI](https://openai.com/zh-Hans-CN/index/science-at-the-frontier/)
+* [我用 PPT 三年做过 300 道算法动画，GPT-6.3 用 8 分钟做完了 6 道](https://mp.weixin.qq.com/s/NDGup4oDqjksvSEdEthFYQ)
 
 
 ## 基本使用
@@ -505,6 +509,7 @@
 * [43个科研智能体工具：文献调研、自动实验、论文写作与科研绘图](https://mp.weixin.qq.com/s/zZWB-Cd0O49cy5B9b_mdLw)
 * [给 WorkBuddy 装上这个 Skill：国家智慧教育平台的教材，一句话下载、整理、还能出练习卷](https://mp.weixin.qq.com/s/Fy0NaxrGuAuSihcDscDLUA)
 * [在WorkBuddy上挖到一个挺离谱的Skill，可以链接全球12亿文献知识库！论文党也能搭建专属AI科研工作台](https://mp.weixin.qq.com/s/nqW2SObczMO1ND7Elgr1GQ)
+* [nature-plot-studio：面向 AI 智能体的 Nature 级科研绘图 Skill，在 WorkBuddy 实测表现如何？！](https://mp.weixin.qq.com/s/3BbXw3lYG9hAov4uiNhlzA)
 
 ## Claude & Codex
 
