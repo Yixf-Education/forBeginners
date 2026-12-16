@@ -510,6 +510,7 @@
 * [给 WorkBuddy 装上这个 Skill：国家智慧教育平台的教材，一句话下载、整理、还能出练习卷](https://mp.weixin.qq.com/s/Fy0NaxrGuAuSihcDscDLUA)
 * [在WorkBuddy上挖到一个挺离谱的Skill，可以链接全球12亿文献知识库！论文党也能搭建专属AI科研工作台](https://mp.weixin.qq.com/s/nqW2SObczMO1ND7Elgr1GQ)
 * [nature-plot-studio：面向 AI 智能体的 Nature 级科研绘图 Skill，在 WorkBuddy 实测表现如何？！](https://mp.weixin.qq.com/s/3BbXw3lYG9hAov4uiNhlzA)
+* [WorkBuddy来了一批科研国家队：这就试试看！](https://mp.weixin.qq.com/s/p4DAKmYpOzTaG84kWl7H3Q)
 
 ## Claude & Codex
 
