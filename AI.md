@@ -202,6 +202,7 @@
 * [我用 PPT 三年做过 300 道算法动画，GPT-6.3 用 8 分钟做完了 6 道](https://mp.weixin.qq.com/s/NDGup4oDqjksvSEdEthFYQ)
 * [今天的AI教育，仍处于“无马之车”阶段](https://mp.weixin.qq.com/s/8jFpy0RoPSTNTYVVZwPDng?scene=1&click_id=625186255)
 * [免费不等于没有价值：R语言带给AI时代的启发](https://mp.weixin.qq.com/s/aTFS-kZnqQcCVVET0hGwmA)
+* [Claude 的生物学猜想目录 · Hacker News 每日摘读](https://hacker-news.bioinfoboost.com/2026-12-18/07/)
 
 
 ## 基本使用
