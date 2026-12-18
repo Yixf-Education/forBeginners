@@ -111,6 +111,8 @@
 * [为什么我放弃 ego-lite，主力切回 Tabbit](https://mp.weixin.qq.com/s/i9qqlZ_XHcC-ytPZ4qRguA)
 * [HelixMind具有自进化特征的科研智能体，支持构建虚拟个人实验室](https://mp.weixin.qq.com/s/bZRLVDPE7s4cK7wvygU34A)
 * [被AI御三家像猴一样耍的时候，应该怎么统一工作环境？](https://mp.weixin.qq.com/s/l-yghAfJpgkzTLCLvKsKKQ)
+* [OpenAI 刚发布 Skydive，GitHub 上就有人逆向开源了！](https://mp.weixin.qq.com/s/zBqXUJsv61EoD4alCaqwHQ)
+* [AI 终于能直接操控 Office 了！这款开源命令行神器的爆火，让批量处理文档彻底告别鼠标！](https://mp.weixin.qq.com/s/UOi8XMn6dwMS8-jmYB03qw)
 
 
 ## 变革思考
@@ -198,6 +200,8 @@
 * [OpenAI｜58万条科研消息揭示科学家如何使用人工智能](https://mp.weixin.qq.com/s/oaDVkzAAoyzmaFd1H7_y3Q)
 * [科学前沿：科学家如何使用 ChatGPT | OpenAI](https://openai.com/zh-Hans-CN/index/science-at-the-frontier/)
 * [我用 PPT 三年做过 300 道算法动画，GPT-6.3 用 8 分钟做完了 6 道](https://mp.weixin.qq.com/s/NDGup4oDqjksvSEdEthFYQ)
+* [今天的AI教育，仍处于“无马之车”阶段](https://mp.weixin.qq.com/s/8jFpy0RoPSTNTYVVZwPDng?scene=1&click_id=625186255)
+* [免费不等于没有价值：R语言带给AI时代的启发](https://mp.weixin.qq.com/s/aTFS-kZnqQcCVVET0hGwmA)
 
 
 ## 基本使用
@@ -267,6 +271,7 @@
 * [AI写的R代码能跑通，结果却是错的：3个不报错的坑](https://mp.weixin.qq.com/s/BF2F66Tnn2FYptNj0iPdjQ)
 * [许愿式分析：说一句话，R 给你一条管道](https://mp.weixin.qq.com/s/mifAOYljnD2-kwBvsiLomQ)
 * [Y叔团队出品：Rho 带来的 Agent 分析新体验](https://mp.weixin.qq.com/s/LHw0FoO6Bns2NEn_8v613w)
+* [AI分析单细胞+空转： WorkBuddy Codex Rho（十二）](https://mp.weixin.qq.com/s/E-MwdbJu9tkTdjifd_zwcg)
 
 
 ## 论文课题
@@ -511,6 +516,10 @@
 * [在WorkBuddy上挖到一个挺离谱的Skill，可以链接全球12亿文献知识库！论文党也能搭建专属AI科研工作台](https://mp.weixin.qq.com/s/nqW2SObczMO1ND7Elgr1GQ)
 * [nature-plot-studio：面向 AI 智能体的 Nature 级科研绘图 Skill，在 WorkBuddy 实测表现如何？！](https://mp.weixin.qq.com/s/3BbXw3lYG9hAov4uiNhlzA)
 * [WorkBuddy来了一批科研国家队：这就试试看！](https://mp.weixin.qq.com/s/p4DAKmYpOzTaG84kWl7H3Q)
+* [吴恩达出手，又一个 Agent 神器开源！](https://mp.weixin.qq.com/s/sYVfrNyEgJ81jkRy_W0B3Q)
+* [又一个神级绘图Skill开源了！](https://mp.weixin.qq.com/s/fmHWygIY6RZjLMXcPc2a2Q)
+* [给 WorkBuddy 装上这 4 个 Skill，实现做 PPT 自由了！](https://mp.weixin.qq.com/s/PUkdJRmMSUvWb06idNKZmw)
+* [普林斯顿大学研究者开源PySR：20分钟给Codex装上公式发现Skill，让AI从数据中寻找数学规律](https://mp.weixin.qq.com/s/lHvOj2HMxGp-K1Sac3KXmA)
 
 ## Claude & Codex
 
