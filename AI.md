@@ -113,6 +113,7 @@
 * [被AI御三家像猴一样耍的时候，应该怎么统一工作环境？](https://mp.weixin.qq.com/s/l-yghAfJpgkzTLCLvKsKKQ)
 * [OpenAI 刚发布 Skydive，GitHub 上就有人逆向开源了！](https://mp.weixin.qq.com/s/zBqXUJsv61EoD4alCaqwHQ)
 * [AI 终于能直接操控 Office 了！这款开源命令行神器的爆火，让批量处理文档彻底告别鼠标！](https://mp.weixin.qq.com/s/UOi8XMn6dwMS8-jmYB03qw)
+* [Orca 新手5 分钟入门指南](https://mp.weixin.qq.com/s/vCvQlZnxfBJltwymOUFgpQ)
 
 
 ## 变革思考
@@ -203,6 +204,9 @@
 * [今天的AI教育，仍处于“无马之车”阶段](https://mp.weixin.qq.com/s/8jFpy0RoPSTNTYVVZwPDng?scene=1&click_id=625186255)
 * [免费不等于没有价值：R语言带给AI时代的启发](https://mp.weixin.qq.com/s/aTFS-kZnqQcCVVET0hGwmA)
 * [Claude 的生物学猜想目录 · Hacker News 每日摘读](https://hacker-news.bioinfoboost.com/2026-12-18/07/)
+* [为了不让 AI 偷走自己的文字，人类发明了一种新字体](https://mp.weixin.qq.com/s/LuNZDxfrlnE6c7HQhd58OA)
+* [Nature：AI正在重塑科学发现，未来科研人员最重要的能力可能不再是做实验](https://mp.weixin.qq.com/s/G00vPKhGhqZT5N7zRXVYWg)
+* [AI写代码一时爽，但质量呢？](https://mp.weixin.qq.com/s/k_1qaM8D8_AMSIrgA5ycmA)
 
 
 ## 基本使用
@@ -375,6 +379,7 @@
 * [2步让Workbuddy变成文献阅读神器](https://mp.weixin.qq.com/s/zDKhuiOMOud0-X2aT0AQAw)
 * [别再直接问大模型“帮我想个选题”了！试试这张会自己查文献生长的画布](https://mp.weixin.qq.com/s/mRyG6tiB7tLzp3EBCoce7w)
 * [WorkBuddy上架科研Buddy应用，一键切换科研专业AI工作台！](https://mp.weixin.qq.com/s/JSRrZFsR-oxuFPqKLfnWEw)
+* [WorkBuddy科研Buddy正式上线：我发现一个科研神器，文献整理终于不用手忙脚乱了！](https://mp.weixin.qq.com/s/uMJuntzLz2A9WZ7WWF3NWw)
 
 
 ## 分析绘图
@@ -521,6 +526,8 @@
 * [又一个神级绘图Skill开源了！](https://mp.weixin.qq.com/s/fmHWygIY6RZjLMXcPc2a2Q)
 * [给 WorkBuddy 装上这 4 个 Skill，实现做 PPT 自由了！](https://mp.weixin.qq.com/s/PUkdJRmMSUvWb06idNKZmw)
 * [普林斯顿大学研究者开源PySR：20分钟给Codex装上公式发现Skill，让AI从数据中寻找数学规律](https://mp.weixin.qq.com/s/lHvOj2HMxGp-K1Sac3KXmA)
+* [给 AI 装个会读文档的 Skill：MinerU 让 PDF 不再是乱码](https://mp.weixin.qq.com/s/CNIJ4rHCEdB42nAv9ATFNg)
+* [一句话画出编辑级图表，这个 GitHub 项目把审美写进了 AI](https://mp.weixin.qq.com/s/Qc-OLwmUXABl9NwRUMKuGw)
 
 ## Claude & Codex
 
