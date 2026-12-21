@@ -114,6 +114,7 @@
 * [OpenAI 刚发布 Skydive，GitHub 上就有人逆向开源了！](https://mp.weixin.qq.com/s/zBqXUJsv61EoD4alCaqwHQ)
 * [AI 终于能直接操控 Office 了！这款开源命令行神器的爆火，让批量处理文档彻底告别鼠标！](https://mp.weixin.qq.com/s/UOi8XMn6dwMS8-jmYB03qw)
 * [Orca 新手5 分钟入门指南](https://mp.weixin.qq.com/s/vCvQlZnxfBJltwymOUFgpQ)
+* [五种科学 Harness横评：Biomni、Claude Science、GPT‑Rosalind、腾讯 BioNexus 与Rho](https://mp.weixin.qq.com/s/hggNBYoGABIHM8rR5ucucQ)
 
 
 ## 变革思考
@@ -207,6 +208,8 @@
 * [为了不让 AI 偷走自己的文字，人类发明了一种新字体](https://mp.weixin.qq.com/s/LuNZDxfrlnE6c7HQhd58OA)
 * [Nature：AI正在重塑科学发现，未来科研人员最重要的能力可能不再是做实验](https://mp.weixin.qq.com/s/G00vPKhGhqZT5N7zRXVYWg)
 * [AI写代码一时爽，但质量呢？](https://mp.weixin.qq.com/s/k_1qaM8D8_AMSIrgA5ycmA)
+* [Nature警告：AI的危险已在2026年暴露无遗，但人类还有机会避免](https://mp.weixin.qq.com/s/K_gZtnRct8m-N7pjRNGVQw)
+* [生物学这座“屎山”，能成为人类科学家抵御AI的最后堡垒吗？对话邓攀、郑书新](https://mp.weixin.qq.com/s/bfzC2aKAe7k8uJNf27-cfA)
 
 
 ## 基本使用
@@ -380,6 +383,7 @@
 * [别再直接问大模型“帮我想个选题”了！试试这张会自己查文献生长的画布](https://mp.weixin.qq.com/s/mRyG6tiB7tLzp3EBCoce7w)
 * [WorkBuddy上架科研Buddy应用，一键切换科研专业AI工作台！](https://mp.weixin.qq.com/s/JSRrZFsR-oxuFPqKLfnWEw)
 * [WorkBuddy科研Buddy正式上线：我发现一个科研神器，文献整理终于不用手忙脚乱了！](https://mp.weixin.qq.com/s/uMJuntzLz2A9WZ7WWF3NWw)
+* [腾讯科研版WorkBuddy：Arscal上线](https://mp.weixin.qq.com/s/SpibFtGBiVb10V0t55vyng)
 
 
 ## 分析绘图
@@ -443,6 +447,7 @@
 * [【AI实践】当AI走进课堂，教学竟然可以这样玩？](https://mp.weixin.qq.com/s/oVSNa74Jew8udidB2AupHw?poc_token=HETAs2mjcj9YNC7w9DmrSDqdNL8rpV_IMqt-2e7f)
 * [教师如何使用AI开展高质量教研](https://mp.weixin.qq.com/s/AkgCFNkwlarhKRNC3tb0Tw)
 * [清华下场做了教育版的Codex，还是开源的。](https://mp.weixin.qq.com/s/f8dKGPJDkNetDqunsOKxRw)
+* [不写一行代码，我用 WorkBuddy 给自己搭了个教研工作台（附可复制提示词）](https://mp.weixin.qq.com/s/wVqdpsqWz_Dbznd5bwX3GQ)
 
 ## Skills
 
@@ -528,6 +533,7 @@
 * [普林斯顿大学研究者开源PySR：20分钟给Codex装上公式发现Skill，让AI从数据中寻找数学规律](https://mp.weixin.qq.com/s/lHvOj2HMxGp-K1Sac3KXmA)
 * [给 AI 装个会读文档的 Skill：MinerU 让 PDF 不再是乱码](https://mp.weixin.qq.com/s/CNIJ4rHCEdB42nAv9ATFNg)
 * [一句话画出编辑级图表，这个 GitHub 项目把审美写进了 AI](https://mp.weixin.qq.com/s/Qc-OLwmUXABl9NwRUMKuGw)
+* [我把好用的办公 Skill 都挑出来了，PPT / Word / Excel 照着装](https://mp.weixin.qq.com/s/CqGyTsdAvW62eQC0RycKpg)
 
 ## Claude & Codex
 
