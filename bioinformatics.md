@@ -667,6 +667,8 @@
 ## AI应用
 
 * [使用 AlphaGenome 预测人类基因组启动子：从安装到分析的完整教程](https://mp.weixin.qq.com/s/uZTlTvVrkrIKRKitguJUCg?poc_token=HN6_s2mjuuEIU4vDUlr0HZha3X50AQdcM3eHJvZW)
+* [TCGA 泛癌多组学：50 条「未见发表」的研究猜想](https://mp.weixin.qq.com/s/hdczphwrONY_38UKfvgXHg)
+* [Claude提出的270项“生物学猜想”完整名单](https://mp.weixin.qq.com/s/jtwLcc8vtgfDFqYuueOZ6A)
 
 ## 肿瘤分析
 
