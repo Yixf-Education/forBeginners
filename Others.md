@@ -488,6 +488,7 @@
 * [分享17个我自己常用的科研工具](https://mp.weixin.qq.com/s/_u-BGalef8-8LRvqKAYo_g)
 * [\[W15-1\] Cover Letter 怎么写？5 段结构 + 3 类必含信息](https://mp.weixin.qq.com/s/pZOrzfhUN0iqK9XmKWJXMQ)
 * [如何让自己的研究真正具有学术价值｜《The Craft of Writing Effectively》学习笔记](https://mp.weixin.qq.com/s/O0ZSnoir2GGuuoXjGfR4tA)
+* [科学史上最荒诞一幕：百名学者看见了不存在的光](https://mp.weixin.qq.com/s/6C38LNgID8DWNEiONxpkqg)
 
 ## 数据集
 
