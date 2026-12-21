@@ -114,6 +114,7 @@
 * [xiaoyang111222/cn-math-taxonomy: 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。](https://github.com/xiaoyang111222/cn-math-taxonomy)
 * [Nature Reviews Cancer，单细胞肿瘤系统发育学](https://mp.weixin.qq.com/s/FwiOQRpMYt5t9XMHZQclJw)
 * [大学高中化，老师和学生都“越来越累”](https://mp.weixin.qq.com/s/VMA45baFXTHF0KalNYzl5Q)
+* [可以边玩游戏边学Python的6款游戏](https://mp.weixin.qq.com/s/XadFHbywGf8FlpTYpm2opQ)
 
 ## 统计
 
