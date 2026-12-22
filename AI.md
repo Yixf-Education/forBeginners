@@ -115,6 +115,7 @@
 * [AI 终于能直接操控 Office 了！这款开源命令行神器的爆火，让批量处理文档彻底告别鼠标！](https://mp.weixin.qq.com/s/UOi8XMn6dwMS8-jmYB03qw)
 * [Orca 新手5 分钟入门指南](https://mp.weixin.qq.com/s/vCvQlZnxfBJltwymOUFgpQ)
 * [五种科学 Harness横评：Biomni、Claude Science、GPT‑Rosalind、腾讯 BioNexus 与Rho](https://mp.weixin.qq.com/s/hggNBYoGABIHM8rR5ucucQ)
+* [WorkBuddy、千问之外，我在 GitHub 挖到了一款企业级 AI 办公神器！](https://mp.weixin.qq.com/s/uLwSvxtxLV9DShaWL7sydQ)
 
 
 ## 变革思考
