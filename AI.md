@@ -116,6 +116,7 @@
 * [Orca 新手5 分钟入门指南](https://mp.weixin.qq.com/s/vCvQlZnxfBJltwymOUFgpQ)
 * [五种科学 Harness横评：Biomni、Claude Science、GPT‑Rosalind、腾讯 BioNexus 与Rho](https://mp.weixin.qq.com/s/hggNBYoGABIHM8rR5ucucQ)
 * [WorkBuddy、千问之外，我在 GitHub 挖到了一款企业级 AI 办公神器！](https://mp.weixin.qq.com/s/uLwSvxtxLV9DShaWL7sydQ)
+* [DeepSeek官方推荐的科研神器agentero-dsh，可以接入workbuddy上使用](https://mp.weixin.qq.com/s/QZJlWYvPlyHycSWqZG40SA)
 
 
 ## 变革思考
@@ -536,6 +537,7 @@
 * [给 AI 装个会读文档的 Skill：MinerU 让 PDF 不再是乱码](https://mp.weixin.qq.com/s/CNIJ4rHCEdB42nAv9ATFNg)
 * [一句话画出编辑级图表，这个 GitHub 项目把审美写进了 AI](https://mp.weixin.qq.com/s/Qc-OLwmUXABl9NwRUMKuGw)
 * [我把好用的办公 Skill 都挑出来了，PPT / Word / Excel 照着装](https://mp.weixin.qq.com/s/CqGyTsdAvW62eQC0RycKpg)
+* [私藏好用的生信分析SKILL推荐，再也不用到处去找了吧？](https://mp.weixin.qq.com/s/wowxga_kvI8UqY6eDh_Smw)
 
 ## Claude & Codex
 
