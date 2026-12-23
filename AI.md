@@ -117,6 +117,7 @@
 * [五种科学 Harness横评：Biomni、Claude Science、GPT‑Rosalind、腾讯 BioNexus 与Rho](https://mp.weixin.qq.com/s/hggNBYoGABIHM8rR5ucucQ)
 * [WorkBuddy、千问之外，我在 GitHub 挖到了一款企业级 AI 办公神器！](https://mp.weixin.qq.com/s/uLwSvxtxLV9DShaWL7sydQ)
 * [DeepSeek官方推荐的科研神器agentero-dsh，可以接入workbuddy上使用](https://mp.weixin.qq.com/s/QZJlWYvPlyHycSWqZG40SA)
+* [GitHub上全是免费神器，但就是没人用](https://mp.weixin.qq.com/s/93XAtya7-ODhyX-HmBae1g)
 
 
 ## 变革思考
