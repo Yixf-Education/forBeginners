@@ -539,6 +539,7 @@
 * [一句话画出编辑级图表，这个 GitHub 项目把审美写进了 AI](https://mp.weixin.qq.com/s/Qc-OLwmUXABl9NwRUMKuGw)
 * [我把好用的办公 Skill 都挑出来了，PPT / Word / Excel 照着装](https://mp.weixin.qq.com/s/CqGyTsdAvW62eQC0RycKpg)
 * [私藏好用的生信分析SKILL推荐，再也不用到处去找了吧？](https://mp.weixin.qq.com/s/wowxga_kvI8UqY6eDh_Smw)
+* [GitHub 热度高可以在WorkBuddy中使用的科研Skill整理合集](https://mp.weixin.qq.com/s/Y-1jDazkuEQVKY--8kZoHA)
 
 ## Claude & Codex
 
