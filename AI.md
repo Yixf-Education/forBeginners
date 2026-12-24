@@ -215,6 +215,7 @@
 * [Nature警告：AI的危险已在2026年暴露无遗，但人类还有机会避免](https://mp.weixin.qq.com/s/K_gZtnRct8m-N7pjRNGVQw)
 * [生物学这座“屎山”，能成为人类科学家抵御AI的最后堡垒吗？对话邓攀、郑书新](https://mp.weixin.qq.com/s/bfzC2aKAe7k8uJNf27-cfA)
 * [人类科学家的时代正在结束？Anthropic最新论文：科学发现遵循Scaling Law，生物学迎来转折点！](https://mp.weixin.qq.com/s/Ps8WIRdpq4o0unEpmi57uw)
+* [「大睡理论」AI时代最可怕的事情，不是你不够努力，而是你一觉醒来，世界已经变了！](https://mp.weixin.qq.com/s/ipCUE82tmOFHzJRlmU_uBw)
 
 
 ## 基本使用
