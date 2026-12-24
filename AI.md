@@ -389,6 +389,8 @@
 * [WorkBuddy上架科研Buddy应用，一键切换科研专业AI工作台！](https://mp.weixin.qq.com/s/JSRrZFsR-oxuFPqKLfnWEw)
 * [WorkBuddy科研Buddy正式上线：我发现一个科研神器，文献整理终于不用手忙脚乱了！](https://mp.weixin.qq.com/s/uMJuntzLz2A9WZ7WWF3NWw)
 * [腾讯科研版WorkBuddy：Arscal上线](https://mp.weixin.qq.com/s/SpibFtGBiVb10V0t55vyng)
+* [我如何用Agent申请国自然/课题研究方案 · 各环节提示词设计](https://mp.weixin.qq.com/s?__biz=MzUzMzk2MzQ1MQ==&mid=2247483895&idx=1&sn=2ef3ef49c7c3b92f88d3cb3176dbba21&scene=21&poc_token=HI5wLGujjRlwgVXX878Z2H9Xeiqot6IRHjOnpgOS)
+* [如何查询过去3年国自然最新立项课题，以及批量下载已立项结题报告？](https://mp.weixin.qq.com/s/Gdb_aCXDEM_lgK0Retkbeg)
 
 
 ## 分析绘图
