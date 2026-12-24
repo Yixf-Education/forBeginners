@@ -598,6 +598,7 @@
 * [拿到一个Excel别急着分析：先让R做这8项数据体检](https://mp.weixin.qq.com/s/ghkyTbLqXpoEz_4rVwRYDQ)
 * [用AI写Tidymodels建模代码，最容易错的不是语法，是数据泄漏](https://mp.weixin.qq.com/s/A_dDMHC0ktnQLYSCbiuo9g)
 * [5个容易被忽略的AI科研统计陷阱，附R语言验证方法](https://mp.weixin.qq.com/s/FkSIi4NxhWtzy0Njr66zUw)
+* [最新 Nature 顶刊又把单细胞 UMAP 玩出新花样了！](https://mp.weixin.qq.com/s/ENQykgYF-DzXXw1b6I7mRA)
 
 # R包
 
