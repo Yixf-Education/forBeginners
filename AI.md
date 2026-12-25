@@ -216,6 +216,9 @@
 * [生物学这座“屎山”，能成为人类科学家抵御AI的最后堡垒吗？对话邓攀、郑书新](https://mp.weixin.qq.com/s/bfzC2aKAe7k8uJNf27-cfA)
 * [人类科学家的时代正在结束？Anthropic最新论文：科学发现遵循Scaling Law，生物学迎来转折点！](https://mp.weixin.qq.com/s/Ps8WIRdpq4o0unEpmi57uw)
 * [「大睡理论」AI时代最可怕的事情，不是你不够努力，而是你一觉醒来，世界已经变了！](https://mp.weixin.qq.com/s/ipCUE82tmOFHzJRlmU_uBw)
+* [AI “杀死” 生物信息了吗？为什么、怎么办？](https://mp.weixin.qq.com/s/mK89EOP3xRQ25Fuw9AIQaw)
+* [AI 内容创作者用 WorkBuddy 给毛坯房设计装修图](https://mp.weixin.qq.com/s/dGjZUMKfqlfJkGrX83Mvfw)
+* [Anthropic：禁止Claude杀害大部分人类，也不得制造生化武器](https://mp.weixin.qq.com/s/UBHuuY_OyoNtzQCKB9o8vQ)
 
 
 ## 基本使用
