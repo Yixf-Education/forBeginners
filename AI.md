@@ -307,11 +307,9 @@
 * [听劝！让审稿人闭嘴！这 14 条 ChatGPT 指令就够了](https://mp.weixin.qq.com/s/fjBNqbgwj6mClRoW_Ims1Q)
 * [为什么导师一天可以阅读 50 篇文献？这 40 个神级 GPT 指令请收好！](https://mp.weixin.qq.com/s/LpzAp-5w2FJcXYpMHhr_xA)
 * [斯坦福大学官方发布的 8 个 ChatGPT 润色指令](https://mp.weixin.qq.com/s/nwONxHvU6xIdnbh0RzZ7sw)
-* [不用求人，DeepSeek 扮演国家自然科学基金审评专家，为申请书初稿提出专业改进意见，快速提升内容质量](https://mp.weixin.qq.com/s/2iH1atzGzpw8FP_esSM_4g)
 * [用 DeepSeek 2 小时搞定一篇论文初稿（全流程攻略）！附 20 个论文高阶提示词！](https://mp.weixin.qq.com/s/fe0d9guKt6w1UqLXOdofpw)
 * [清华大学第四弹：DeepSeek+DeepResearch 让科研像聊天一样简单（附 PDF）](https://mp.weixin.qq.com/s/6xqqP0IQorXqz5oZeFBAyg?poc_token=HJnJt2ejj2HA892f74rgEjeh4rD0F29MG8xkE17l)
 * [90 个 DeepSeek 学术提示词，24 小时完成一篇论文！（无套路，直接领）](https://mp.weixin.qq.com/s/AAbokb9m012SC3tj_3piLg)
-* [我愿称之为修改国自然基金最伟大的 Deepseeek 提示词](https://mp.weixin.qq.com/s/9JR7esY62PiKLvukqgjZRg)
 * [手把手教你用 deepseek 高效阅读文献并完成文献综述写作](https://mp.weixin.qq.com/s/1EG8Pe15q1uduwcS5YKcDw)
 * [论文选题的 “降维打击”：用 DeepSeek 发现别人看不到的研究机会](https://mp.weixin.qq.com/s/u_q8gZQGCmDt_95t3b-7WA)
 * [100 个顶级 DeepSeek 提示词 —— 论文润色篇](https://mp.weixin.qq.com/s/AN11i0exZ9-JZuVhbxumfQ)
@@ -344,7 +342,6 @@
 * [EvoPresent：一键美化您的学术报告](https://mp.weixin.qq.com/s/A5dkmLVmcpD_8DaPhO7bwg)
 * [后悔没早点发现这些DeepSeek润色指令！](https://mp.weixin.qq.com/s/t4ev3yHcmyfJ_vIE4DEEaQ)
 * [告别手动查文献！用Claude Haiku 4.5一键帮你检索+插入参考文献，科研效率直接翻倍（附实操演示+AI提示词）](https://mp.weixin.qq.com/s/HKSgSteDkbgcVxVIPRlz4A)
-* [数据不外泄：一个专门写国自然的AI工具](https://mp.weixin.qq.com/s/3_tglI9vHeLVLt4c8UwmYg)
 * [只需提问，AI 完成实验？Scitex 曝光：从数据生成到论文写作、评审发表的全自动时代来了！](https://mp.weixin.qq.com/s/6cebOUmqDAnulLug0L7V2A)
 * [震惊！Nature Methods 的 AI 细胞注释，Prompt 竟然只有一句话？](https://mp.weixin.qq.com/s/DhgBezaaVjZopDN6AaZYcQ)
 * [手搓一个Agent: BioLitKG-生信文献分析神器,让AI帮你读文献!](https://mp.weixin.qq.com/s?__biz=Mzk1NzYxOTIwMg==&mid=2247483888&idx=1&sn=8be6daa278e3bac346b323857c3b7f88&scene=21&poc_token=HNsCeGmjkiytRtCAJmqpVPOGfuZSsHq18UXiKEod)
@@ -365,7 +362,6 @@
 * [Cursor/Claude 梦幻联动：一键生成完美 LaTeX 代码，导师看完都以为我开挂了，让 AI 变成你的顶级学术秘书](https://mp.weixin.qq.com/s/vYD3RV2lkRkpTi4B8MjioQ)
 * [把你研究生导师十年经验塞进 Claude，这件事比我想象的有意思](https://mp.weixin.qq.com/s/v_h1JKqOqtEraQap-evHOQ)
 * [第一作者解读｜OmicOS：突破现有生物学Agent的瓶颈，任何人都能在自己的电脑上完成分析](https://mp.weixin.qq.com/s/jN5ee9sacOCvY6XyLpD0og)
-* [一句话下载国家基金结题报告：我把繁琐的网页翻页整理成了一个自动化工具](https://mp.weixin.qq.com/s/u19br9ZIPb-L03KWkL7JGQ)
 * [我开源了自己的文献检索工作流：PaperSeek](https://mp.weixin.qq.com/s/EDjSVFFVnXN2OPU5sVJuNQ)
 * [Paper2Any：论文丢进去，PPT、架构图、海报都能往外吐](https://mp.weixin.qq.com/s/wV3mmcdWrpI6zk3oqltnbQ)
 * [Claude Science几周干完两年活，10倍科研提速真来了？](https://mp.weixin.qq.com/s/8DMcQvJoN_l106DeKD2gPA?scene=1&click_id=113)
@@ -393,8 +389,16 @@
 * [WorkBuddy上架科研Buddy应用，一键切换科研专业AI工作台！](https://mp.weixin.qq.com/s/JSRrZFsR-oxuFPqKLfnWEw)
 * [WorkBuddy科研Buddy正式上线：我发现一个科研神器，文献整理终于不用手忙脚乱了！](https://mp.weixin.qq.com/s/uMJuntzLz2A9WZ7WWF3NWw)
 * [腾讯科研版WorkBuddy：Arscal上线](https://mp.weixin.qq.com/s/SpibFtGBiVb10V0t55vyng)
+
+## 基金项目
+
+* [国自然AI工具对比：YILA、Codex、DeepSeek、Gemini、Claude 怎么选才不踩坑？](https://mp.weixin.qq.com/s/oMBdVsGzaHB1MM9vzffHgg)
 * [我如何用Agent申请国自然/课题研究方案 · 各环节提示词设计](https://mp.weixin.qq.com/s?__biz=MzUzMzk2MzQ1MQ==&mid=2247483895&idx=1&sn=2ef3ef49c7c3b92f88d3cb3176dbba21&scene=21&poc_token=HI5wLGujjRlwgVXX878Z2H9Xeiqot6IRHjOnpgOS)
 * [如何查询过去3年国自然最新立项课题，以及批量下载已立项结题报告？](https://mp.weixin.qq.com/s/Gdb_aCXDEM_lgK0Retkbeg)
+* [不用求人，DeepSeek 扮演国家自然科学基金审评专家，为申请书初稿提出专业改进意见，快速提升内容质量](https://mp.weixin.qq.com/s/2iH1atzGzpw8FP_esSM_4g)
+* [我愿称之为修改国自然基金最伟大的 Deepseeek 提示词](https://mp.weixin.qq.com/s/9JR7esY62PiKLvukqgjZRg)
+* [一句话下载国家基金结题报告：我把繁琐的网页翻页整理成了一个自动化工具](https://mp.weixin.qq.com/s/u19br9ZIPb-L03KWkL7JGQ)
+* [数据不外泄：一个专门写国自然的AI工具](https://mp.weixin.qq.com/s/3_tglI9vHeLVLt4c8UwmYg)
 
 
 ## 分析绘图
