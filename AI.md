@@ -440,6 +440,7 @@
 * [当组学分析开始听懂你的话|OmicStudio以AI重新设计科研云平台](https://mp.weixin.qq.com/s/vts167Ckm32OhB0hZDGPmw)
 * [让 Codex 重绘科研图片：生成一份真正可编辑的 PPT](https://mp.weixin.qq.com/s/fjwy512j3Ur8aLkWIuoJYw)
 * [如何使用DeepSeek进行相关性分析和图表绘制？](https://mp.weixin.qq.com/s/tSa9DMPzp-IbSG3O_6bEsA)
+* [斯坦福开源Biomni解析：150个生物工具与本地部署指南](https://mp.weixin.qq.com/s/IQMcAZvWGNpY_Je7nf0MAg)
 
 ## 生物模型
 
