@@ -235,3 +235,7 @@
 * [只需一个GEO编号，一键跑完单细胞全流程——自动质控、双细胞、聚类、注释、差异、富集全给你](https://mp.weixin.qq.com/s/Z8x1a1Q8A5uQq3qAzBpDpg)
 * [细胞通讯三剑客：CellChat、CellPhoneDB 与 NicheNet](https://mp.weixin.qq.com/s/9a8YXnfgmkQzIWBBiSVogA)
 * [Nature发布的scTME R 包：内置 7 大类/45 亚群 reference + 1000 细胞示例数据，装完即跑](https://mp.weixin.qq.com/s/HxSvfpmgf5lUv31g5Y_jlA)
+
+## 单细胞多组学
+
+* [单细胞ATAC多组学正当时：一个细胞两条线索，表达和调控的完整因果链](https://mp.weixin.qq.com/s/HKyNl_iLKncDXu7_7DS8mA)
