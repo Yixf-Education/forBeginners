@@ -206,6 +206,7 @@
 * [400 页论文改字只需 14 毫秒！有人用 Rust 重写了 LaTeX 引擎，实时预览终于要来了](https://mp.weixin.qq.com/s/CXQaO5i3B_dAPddlG4i__g)
 * [还在一键默认安装TeX Live？你的硬盘正在被大量无用文件悄悄吃掉！](https://mp.weixin.qq.com/s/dDYfPtHwD0nt2SU2wXa4dw)
 * [告别手写 TikZ！ACM MM 最佳论文：上传图片直接生成科研绘图代码](https://mp.weixin.qq.com/s/bZduO9BoPQNzjbNzzEw07g)
+* [告别混乱 LaTeX 源码！tex‑fmt，Rust 写的极速格式化工具](https://mp.weixin.qq.com/s/qYCC2hiYLNkw7-lUPYQCKQ)
 
 
 ## 教学
