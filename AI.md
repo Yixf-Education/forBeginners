@@ -119,6 +119,8 @@
 * [DeepSeek官方推荐的科研神器agentero-dsh，可以接入workbuddy上使用](https://mp.weixin.qq.com/s/QZJlWYvPlyHycSWqZG40SA)
 * [GitHub上全是免费神器，但就是没人用](https://mp.weixin.qq.com/s/93XAtya7-ODhyX-HmBae1g)
 * [61K Star，这个开源工具，能把大模型搬到你电脑上，并接到 WorkBuddy 中！](https://mp.weixin.qq.com/s/uBrzW8b1U--oshVU-EbcIg)
+* [WorkBuddy能白嫖Nano Banana 3和GPT Image 2.6直接生图了！](https://mp.weixin.qq.com/s/M43D_4cot7V_9llcO2yTxw)
+* [Genpilot上线Co-scientist模式：面向长流程科研的多假说并行验证](https://mp.weixin.qq.com/s/BJLBB39MW93LYRUxwAlccA)
 
 
 ## 变革思考
@@ -442,6 +444,7 @@
 * [让 Codex 重绘科研图片：生成一份真正可编辑的 PPT](https://mp.weixin.qq.com/s/fjwy512j3Ur8aLkWIuoJYw)
 * [如何使用DeepSeek进行相关性分析和图表绘制？](https://mp.weixin.qq.com/s/tSa9DMPzp-IbSG3O_6bEsA)
 * [斯坦福开源Biomni解析：150个生物工具与本地部署指南](https://mp.weixin.qq.com/s/IQMcAZvWGNpY_Je7nf0MAg)
+* [24 张 Visium 切片 AI 复现基因集打分！顺便实测余光创团队开源的 Rho：AI 做生信终于不再是“黑盒”了](https://mp.weixin.qq.com/s/DJeFB3yzwcpNBVzD1tQ1Hw)
 
 ## 生物模型
 
@@ -553,6 +556,7 @@
 * [我把好用的办公 Skill 都挑出来了，PPT / Word / Excel 照着装](https://mp.weixin.qq.com/s/CqGyTsdAvW62eQC0RycKpg)
 * [私藏好用的生信分析SKILL推荐，再也不用到处去找了吧？](https://mp.weixin.qq.com/s/wowxga_kvI8UqY6eDh_Smw)
 * [GitHub 热度高可以在WorkBuddy中使用的科研Skill整理合集](https://mp.weixin.qq.com/s/Y-1jDazkuEQVKY--8kZoHA)
+* [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/_e3L7plcg8QRGE0hbe6NAA)
 
 ## Claude & Codex
 
