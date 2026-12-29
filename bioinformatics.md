@@ -89,6 +89,7 @@
 * [这个网站下载数据贼方便：seqout](https://mp.weixin.qq.com/s/NTbqjaQ6cqiOvnl2dKcdGA)
 * [超好用的生信平台](https://mp.weixin.qq.com/s/E43pvrnsgD4nU-0wzVv19Q)
 * [用 AI Agent 群体重写整个生信工具栈，还重跑全网 20 亿单细胞：开源生态 Panbiota 深度解析](https://mp.weixin.qq.com/s/_boN5CjXOQ95GVSh3Lgfsg?scene=1&click_id=1829112271)
+* [国内服务器跑通 nf-core 的三大拦路虎：Nextflow 版本兼容、Wave/BioContainers 镜像超时与 34 套离线固化实录](https://mp.weixin.qq.com/s/ecgKLBZ1e1F2inu5w2JavA)
 
 ## 生信问题与编程技能
 * [**GitHub - gao-lab/Guideline-for-Computational-Biology-and-Bioinformatics**](https://github.com/gao-lab/Guideline-for-Computational-Biology-and-Bioinformatics?tab=readme-ov-file#head3)
