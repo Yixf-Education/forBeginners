@@ -122,6 +122,7 @@
 * [WorkBuddy能白嫖Nano Banana 3和GPT Image 2.6直接生图了！](https://mp.weixin.qq.com/s/M43D_4cot7V_9llcO2yTxw)
 * [Genpilot上线Co-scientist模式：面向长流程科研的多假说并行验证](https://mp.weixin.qq.com/s/BJLBB39MW93LYRUxwAlccA)
 * [Orca 再次封神！！](https://mp.weixin.qq.com/s/DWlVqDeOJBxOaMZKLq2flA)
+* [终于有一款让我眼前一亮的 AI 编程工作台！](https://mp.weixin.qq.com/s/CQ6tX2XV_kv57dH4gES-Ig)
 
 
 ## 变革思考
@@ -559,6 +560,7 @@
 * [GitHub 热度高可以在WorkBuddy中使用的科研Skill整理合集](https://mp.weixin.qq.com/s/Y-1jDazkuEQVKY--8kZoHA)
 * [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/_e3L7plcg8QRGE0hbe6NAA)
 * [cns-skills：让科研绘图进入免费时代！](https://mp.weixin.qq.com/s/9YMziKpFTk7hs2NCIQEJxg)
+* [断崖式第1，这款Skill有点东西！](https://mp.weixin.qq.com/s/2f2iwjqvFTd9dp4InVOjZA)
 
 ## Claude & Codex
 
