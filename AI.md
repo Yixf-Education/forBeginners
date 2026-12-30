@@ -121,6 +121,7 @@
 * [61K Star，这个开源工具，能把大模型搬到你电脑上，并接到 WorkBuddy 中！](https://mp.weixin.qq.com/s/uBrzW8b1U--oshVU-EbcIg)
 * [WorkBuddy能白嫖Nano Banana 3和GPT Image 2.6直接生图了！](https://mp.weixin.qq.com/s/M43D_4cot7V_9llcO2yTxw)
 * [Genpilot上线Co-scientist模式：面向长流程科研的多假说并行验证](https://mp.weixin.qq.com/s/BJLBB39MW93LYRUxwAlccA)
+* [Orca 再次封神！！](https://mp.weixin.qq.com/s/DWlVqDeOJBxOaMZKLq2flA)
 
 
 ## 变革思考
@@ -557,6 +558,7 @@
 * [私藏好用的生信分析SKILL推荐，再也不用到处去找了吧？](https://mp.weixin.qq.com/s/wowxga_kvI8UqY6eDh_Smw)
 * [GitHub 热度高可以在WorkBuddy中使用的科研Skill整理合集](https://mp.weixin.qq.com/s/Y-1jDazkuEQVKY--8kZoHA)
 * [可检索全球12亿文献的Skill，WorkBuddy和codex都能用！](https://mp.weixin.qq.com/s/_e3L7plcg8QRGE0hbe6NAA)
+* [cns-skills：让科研绘图进入免费时代！](https://mp.weixin.qq.com/s/9YMziKpFTk7hs2NCIQEJxg)
 
 ## Claude & Codex
 
@@ -642,6 +644,7 @@
 * [博林智研上线 WorkBuddy：医学科研的 AI 工作台](https://mp.weixin.qq.com/s/mYsyLoRzKE4AjLLlDWP4Ow)
 * [AIPOCH Open-Science科研工作台1.0.0 正式发布：为“可复现”而生，用 .science 研究包交接科研项目](https://mp.weixin.qq.com/s/_m598T-oA-CeM_RDIOGt9w)
 * [腾讯科研版WorkBuddy：Arscal上线](https://mp.weixin.qq.com/s/1kgZoNna2rvSnzwjFN1MfA)
+* [简单设置，立刻让WorkBuddy聪明百倍](https://mp.weixin.qq.com/s/Q45jWe2ebRTdGP3gkHoYaA)
 
 ## 学习资料
 
