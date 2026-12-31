@@ -224,6 +224,7 @@
 * [AI 内容创作者用 WorkBuddy 给毛坯房设计装修图](https://mp.weixin.qq.com/s/dGjZUMKfqlfJkGrX83Mvfw)
 * [Anthropic：禁止Claude杀害大部分人类，也不得制造生化武器](https://mp.weixin.qq.com/s/UBHuuY_OyoNtzQCKB9o8vQ)
 * [聊聊大睡理论：如果二十分钟就够了，那五年算什么](https://mp.weixin.qq.com/s/tHroAj9C-jTBMPlEl5iB7Q)
+* [Kimi 刚下场做“生命科学插件”，临床医生以后做多组学还用找生信人吗？](https://mp.weixin.qq.com/s/HXDpDqxCkP_f1_DNXwxaBg)
 
 
 ## 基本使用
